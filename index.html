@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mintra Luxe | Fashion That Moves Fast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a href="#" class="brand">
+        <span class="brand-mark">M</span>
+        <div>
+          <strong>Mintra Luxe</strong>
+          <span>Upgraded fashion marketplace</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#new">New In</a>
+        <a href="#women">Women</a>
+        <a href="#men">Men</a>
+        <a href="#trending">Trending</a>
+        <a href="#offers">Offers</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="ghost-btn">Search</button>
+        <button class="primary-btn">Bag (2)</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="new">
+        <div class="hero-copy">
+          <p class="eyebrow">Spring-Summer Edit 2026</p>
+          <h1>The upgraded fashion experience for bold everyday style.</h1>
+          <p class="hero-text">
+            Discover trending outfits, premium labels, and creator-curated looks in a vibrant shopping space inspired by fast-moving modern fashion.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#trending" class="primary-btn">Shop Trending</a>
+            <a href="#collections" class="ghost-btn">Explore Collections</a>
+          </div>
+
+          <div class="hero-stats">
+            <article>
+              <strong>1.2M+</strong>
+              <span>monthly style searches</span>
+            </article>
+            <article>
+              <strong>4.8/5</strong>
+              <span>average shopper rating</span>
+            </article>
+            <article>
+              <strong>24H</strong>
+              <span>express metro delivery</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card floating-card">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80" alt="Fashion model in a colorful modern outfit">
+            <div class="card-badge">Hot Drop</div>
+          </div>
+          <div class="hero-side-grid">
+            <article class="mini-panel glow-panel">
+              <p>Deal ends in</p>
+              <strong id="countdown">08:14:27</strong>
+              <span>Extra 25% off on curated styles</span>
+            </article>
+            <article class="mini-look">
+              <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80" alt="Trending women fashion look">
+              <div>
+                <p>Creator Pick</p>
+                <strong>Street Glow Set</strong>
+              </div>
+            </article>
+            <article class="mini-look">
+              <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80" alt="Trending men fashion look">
+              <div>
+                <p>Fresh Arrival</p>
+                <strong>Urban Motion Fit</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="collections" id="collections">
+        <div class="section-heading">
+          <p class="eyebrow">Curated Collections</p>
+          <h2>Shop by mood, not just by category.</h2>
+        </div>
+
+        <div class="collection-grid">
+          <article class="collection-card large-card warm">
+            <div>
+              <p>Festival Heat</p>
+              <h3>Radiant fits with shimmer, flare, and statement color.</h3>
+            </div>
+          </article>
+          <article class="collection-card soft">
+            <div>
+              <p>Work Refresh</p>
+              <h3>Sharp layers with modern comfort.</h3>
+            </div>
+          </article>
+          <article class="collection-card punch">
+            <div>
+              <p>Weekend Drift</p>
+              <h3>Easy essentials made for city escapes.</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="product-section" id="trending">
+        <div class="section-heading row">
+          <div>
+            <p class="eyebrow">Trending Now</p>
+            <h2>Best-rated styles shoppers are adding right now.</h2>
+          </div>
+          <div class="filter-group">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="women">Women</button>
+            <button class="filter-btn" data-filter="men">Men</button>
+            <button class="filter-btn" data-filter="street">Street</button>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-category="women street">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Woman wearing a stylish orange jacket">
+            <div class="product-copy">
+              <p class="product-brand">Label Nova</p>
+              <h3>Sunset Pulse Jacket</h3>
+              <div class="product-meta">
+                <span class="price">Rs 2,499</span>
+                <span class="rating">4.9 / 5</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="men street">
+            <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80" alt="Man in a premium smart casual outfit">
+            <div class="product-copy">
+              <p class="product-brand">Mono Club</p>
+              <h3>Midnight Tailored Set</h3>
+              <div class="product-meta">
+                <span class="price">Rs 3,299</span>
+                <span class="rating">4.7 / 5</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="women">
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80" alt="Woman in a flowing premium dress">
+            <div class="product-copy">
+              <p class="product-brand">Aura Line</p>
+              <h3>Rose Motion Dress</h3>
+              <div class="product-meta">
+                <span class="price">Rs 2,899</span>
+                <span class="rating">4.8 / 5</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="men">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=80" alt="Man in a relaxed beige fashion look">
+            <div class="product-copy">
+              <p class="product-brand">Frame & Form</p>
+              <h3>Sand Drift Overshirt</h3>
+              <div class="product-meta">
+                <span class="price">Rs 1,999</span>
+                <span class="rating">4.6 / 5</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="banner-strip" id="offers">
+        <div>
+          <p class="eyebrow">Limited Offer</p>
+          <h2>Extra 30% off on premium edits when you join the insider club.</h2>
+        </div>
+        <a href="#" class="primary-btn">Unlock Offer</a>
+      </section>
+
+      <section class="editorial-grid">
+        <article class="editorial-card wide" id="women">
+          <div class="editorial-copy">
+            <p>Women Spotlight</p>
+            <h3>Radiant color stories with runway-inspired energy.</h3>
+            <a href="#" class="text-link">Browse women styles</a>
+          </div>
+        </article>
+        <article class="editorial-card" id="men">
+          <div class="editorial-copy">
+            <p>Men Spotlight</p>
+            <h3>Elevated basics and trend-led streetwear drops.</h3>
+            <a href="#" class="text-link">Browse men styles</a>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
